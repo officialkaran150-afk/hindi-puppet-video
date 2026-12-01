@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hindi Puppet Story Demo</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;background:#171923;color:white;font-family:Arial,sans-serif}
+main{width:100%;max-width:1920px;margin:auto}
+.scene{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;background:linear-gradient(#86c5e8 0 58%,#4e9b59 58% 100%);display:flex;align-items:end;justify-content:space-around;padding:7% 8% 9%}
+.scene:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 80% 18%,#fff4a8 0 5%,transparent 5.3%),linear-gradient(130deg,transparent 0 60%,#ffffff18 60%);pointer-events:none}
+.hill{position:absolute;bottom:18%;width:120%;height:35%;background:#397b48;border-radius:50% 50% 0 0;left:-10%}
+.character{position:relative;z-index:2;width:18%;height:55%;display:flex;flex-direction:column;align-items:center;animation:sway 3s ease-in-out infinite}
+.head{width:54%;aspect-ratio:1;border-radius:48%;background:#b87545;border:5px solid #4a2c25;position:relative}
+.hair{position:absolute;top:-9%;left:0;width:100%;height:35%;background:#29202a;border-radius:50% 50% 15% 15%}
+.eye{position:absolute;top:43%;left:27%;width:8%;height:8%;background:#20191a;border-radius:50%;box-shadow:26px 0 #20191a}
+.body{width:65%;height:42%;background:#d94b42;border:5px solid #4a2c25;border-radius:24% 24% 12% 12%;position:relative}
+.arm{position:absolute;top:15%;width:24%;height:65%;background:#b87545;border:4px solid #4a2c25;border-radius:30px;transform-origin:top}
+.arm.left{left:-20%;animation:wave 2s ease-in-out infinite}.arm.right{right:-20%;transform:rotate(-15deg)}
+.legs{width:55%;height:28%;display:flex;justify-content:space-around}
+.leg{width:25%;height:100%;background:#43364d;border:4px solid #261f2c;border-radius:0 0 12px 12px}
+.guard .body{background:#3479a9}.guard{animation-delay:-1s}
+.caption{position:absolute;z-index:4;bottom:2%;left:4%;right:4%;text-align:center;font-size:clamp(12px,2.1vw,38px);font-weight:bold;text-shadow:2px 3px 3px #000;background:#0008;padding:1.3%;border-radius:12px}
+.name{position:absolute;top:3%;left:3%;z-index:4;font-size:clamp(12px,1.6vw,28px);font-weight:bold}
+@keyframes sway{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-3%) rotate(2deg)}}
+@keyframes wave{0%,100%{transform:rotate(18deg)}50%{transform:rotate(-48deg)}}
+</style></head>
+<body><main>
+<section class="scene">
+<div class="name">राजकुमार आरव और वीर</div><div class="hill"></div>
+<div class="character"><div class="head"><div class="hair"></div><div class="eye"></div></div><div class="body"><i class="arm left"></i><i class="arm right"></i></div><div class="legs"><i class="leg"></i><i class="leg"></i></div></div>
+<div class="character guard"><div class="head"><div class="hair"></div><div class="eye"></div></div><div class="body"><i class="arm left"></i><i class="arm right"></i></div><div class="legs"><i class="leg"></i><i class="leg"></i></div></div>
+<div class="caption">एक समय की बात है, एक राज्य में राजकुमार आरव रहता था।</div>
+</section></main></body></html>

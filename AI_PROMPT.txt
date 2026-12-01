@@ -1,0 +1,7 @@
+Meri Hindi story ko 16:9 YouTube puppet-animation video mein badlo.
+5–10 minute ki kahani ko 10–18 scenes mein baanto. Har character ka design poori
+video mein consistent rakho. Har scene ke liye background, expressions, body
+movement, camera movement aur Hindi captions add karo. Original Indian illustrated
+puppet style use karo; kisi existing channel ke exact characters copy mat karo.
+Hindi male narration ke liye alag script do. Complete working HTML/CSS/JavaScript
+code do jo GiveMotion ke saath render ho sake. Main drawing nahi kar sakta.
